@@ -127,12 +127,15 @@ def Variables_Program():
         
         
         if choice == 1:
-            name = "Python"
-            print("\nLanguage", name)
+            name = "Zeus"
+            print("\nMy name is", name)
+            print("\n This creates a variable named name and assigns it the value Zeus. The print statement displays the message My name is Zeus on the screen. The slash n adds a new line before displaying the message.")
         
         elif choice == 2:
             age = 21
             print("\nI am", age, "Years Old")
+            print("\n This code uses an integer variable named age to store the number 21. It then displays the age on the screen using the print() function. Since 21 is a whole number, it is considered an integer data type in Python.")
+
             
         elif choice == 3:
             name = "Zeus"
@@ -209,7 +212,7 @@ def Conditionals_Program():
 
             if age >= 18:
                 print("You are Eligible")
-                print("\n This uses an if statement to check the user's age. The input() function asks the user to enter their age, while int() converts the input into a number. If the age is 18 or above, the program displays You are Eligible.)
+                print("\n This uses an if statement to check the user's age. The input() function asks the user to enter their age, while int() converts the input into a number. If the age is 18 or above, the program displays You are Eligible.")
         
         elif == 2:
             
@@ -224,7 +227,7 @@ def Conditionals_Program():
             
                
         elif choice == 3:
-            score = int(input("Enter Your Score in Exam: ")
+            score = int(input("Enter Your Score in Exam: "))
             
             if score == 100:
                 print("Congrats you got a perfect score")
