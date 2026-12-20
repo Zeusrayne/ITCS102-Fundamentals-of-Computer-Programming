@@ -103,8 +103,9 @@ def Print_Program():
             print(" \nHello World ")
         
         elif choice == 2:
-            print("\nWelcome To Python Fundamental System")
-            print("\nWhere Learning Code is Fun")
+            print("\nHello World")
+            print("\nThis is my First Code")
+            print("\nI have enjoyed doing this")
             
         elif choice == 3:
             name = "Zeus"
@@ -134,7 +135,7 @@ def Variables_Program():
             print("\nI am", age, "Years Old")
             
         elif choice == 3:
-            name = "Kyle"
+            name = "Zeus"
             age = 21
             bday = "January 15"
             
@@ -208,38 +209,82 @@ def Conditionals_Program():
 
             if age >= 18:
                 print("You are Eligible")
-            
+                print("\n This uses an if statement to check the user's age. The input() function asks the user to enter their age, while int() converts the input into a number. If the age is 18 or above, the program displays You are Eligible.)
         
-        elif choice == 2:
-            age = int(input("Enter a Valid Age:  "))
+        elif == 2:
             
+            age = int(input("Enter a Valid Age:  "))
+    
             if age >= 18:
                 print("You are an adult")
             
             else:
                 print("You are a Minor")
+                print("\n This uses if-else statements to determine whether the user is an adult or a minor based on their age. The program asks the user to enter their age. If the age is 18 or above, it displays You are an adult. Otherwise, it displays You are a Minor.")
             
-
-            
+               
         elif choice == 3:
-            
             score = int(input("Enter Your Score in Exam: ")
             
             if score == 100:
                 print("Congrats you got a perfect score")
                 
-            elif grade >= 85:
+            elif score >= 85:
                 ("Congrats you got a high Score")
             
-            elif grade >= 75:
+            elif score >= 75:
                 ("Congrats you Passed")
             
             else:
                 print("You Have Failed")
+                print("\n This uses if-elif-else statements to evaluate the user's exam score. The program asks the user to enter their score and checks which condition matches. If the score is 100, it displays a perfect score message. If the score is 85 or above, it displays a high score message. If the score is 75 or above, it displays a passing message. Otherwise, it displays a failed message.")
         
         
         elif choice == 4:
             break
                 
+        else:
+            print("\nINVALID CHOICE TRY AGAIN")
+
+#Loops
+def loops_Program():
+    while True:
+        loops_Menu()
+        choice = int(input("\nInput a Choice You Want ===>  "))
+        
+        if choice == 1:
+            for numbers in range (0,10):
+                print(numbers)
+
+            print("\n this uses a for loop to repeat a task multiple times. The range(0,10) makes the loop start at 0 and continue up to 9. The print(numbers) displays each number one by one until the loop finishes.")
+        
+        elif choice == 2:
+            number = 1
+            
+            while number <= 10:
+                print(number)
+                number = number + 1
+
+            print("\n this uses a while loop to repeatedly display numbers from 1 to 10. The loop continues as long as the number is less than or equal to 10. The number = number + 1 increases the value by 1 after each repetition until the condition becomes false and the loop stops.")
+                
+        elif choice == 3:
+            for number in range (0,10):
+                print(number)
+                if number == 10:
+                    break
+
+            print("\n This uses a for loop to display numbers from 0 to 10. The if statement checks if the number reaches 10. Once the condition is true, the break statement immediately stops the loop.")
+        
+        elif choice == 4:
+            for number in range (0,11):
+                print(number)
+                if number == 5:
+                    continue
+
+            print("\n This uses a for loop to display numbers from 0 to 10. The if statement checks if the number is equal to 5. When the condition is true, the continue statement skips the remaining part of the current loop and moves to the next repetition. Unlike break, it does not stop the entire loop.")
+                
+        elif choice == 5:
+            break
+                        
         else:
             print("\nINVALID CHOICE TRY AGAIN")
