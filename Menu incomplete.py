@@ -1,5 +1,3 @@
-#Menu Final Project
-
 def main():
     while True:
         print("\n====================================")
@@ -64,8 +62,8 @@ def Operators_Menu():
 def Conditionals_Menu():
     print("\n=======CONDITIONALS========")
     print("1. if Statements ")
-    print("2. if-else Statements")
-    print("3. if-elif-else Statements ")
+    print("2. if else Statements")
+    print("3. if elif else Statements ")
     print("4. Back To Menu ")
     
 def Loops_Menu():
@@ -93,7 +91,7 @@ def Function_Menu():
 
 #Functions For The Menus
 
-#For Print Section
+#Print Section
 
 def Print_Program():
     while True:
@@ -110,7 +108,7 @@ def Print_Program():
             
         elif choice == 3:
             name = "Zeus"
-            print (f' \nI am {name} and I am a boy')
+            print ("\nI am", name, "and I am a Good Student")
         
         elif choice == 4:
             break
@@ -119,7 +117,7 @@ def Print_Program():
             print("\nINVALID CHOICE TRY AGAIN")
             
 
-#For Variables Section
+#Variables Section
 
 def Variables_Program():
     while True:
@@ -206,35 +204,35 @@ def Conditionals_Program():
         
         
         if choice == 1:
-            age = int(input("Enter Valid Age.  "))
+            age = int(input("Enter Your Age:  "))
 
             if age >= 18:
-                print("You are a fully fledge adult")
+                print("You are Eligible")
             
         
         elif choice == 2:
-            age = int(input("Enter Valid Age.  "))
+            age = int(input("Enter a Valid Age:  "))
             
             if age >= 18:
-                print("You are a fully fledge adult")
+                print("You are an adult")
             
             else:
-                print("You are a adolecent")
+                print("You are a Minor")
             
 
             
         elif choice == 3:
             
-            grade = int(input("Enter Valid Grade.  "))
+            score = int(input("Enter Your Score in Exam: ")
             
-            if grade >= 90:
-                print("You are an outstanding Student")
+            if score == 100:
+                print("Congrats you got a perfect score")
                 
             elif grade >= 85:
-                ("You are a Good Students")
+                ("Congrats you got a high Score")
             
             elif grade >= 75:
-                ("You Barely Passed, Do Better")
+                ("Congrats you Passed")
             
             else:
                 print("You Have Failed")
